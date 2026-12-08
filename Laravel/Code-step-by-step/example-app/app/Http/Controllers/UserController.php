@@ -30,6 +30,9 @@ class UserController extends Controller
 
     public function add(Request $request)
     {
-        return $request->all();
+        /*return $request->only(['dob', 'phone']);
+        return $request->except(['_token', 'dob']);
+        return $request->has('dob');*/
+        return $request->input('name', 'guest');
     }
 }
