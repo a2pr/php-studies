@@ -27,4 +27,9 @@ class UserController extends Controller
     {
         return view('user/welcome');
     }
+
+    public function add(Request $request)
+    {
+        return $request->all();
+    }
 }

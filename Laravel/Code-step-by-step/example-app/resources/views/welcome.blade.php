@@ -11,11 +11,10 @@ Hello laravel
 <a class="green-heading" href="/about">about</a>
 <a href="/contact">contact</a>
 <a href="/about/andres">about andres</a>
-{{--
-<a href="{{route('about')}}">about</a>
-<a href="{{route('contact')}}">contact</a>
-<a href="{{route('contact', ['user'=> 'andres'])}}">contact andres</a>
---}}
+<x-alert msg="user is added" type="info"></x-alert>
+<x-alert msg="this user is already exist" type="warning"></x-alert>
+<x-alert msg="user not found" type="error"></x-alert>
 @include('common.inner', ['name'=> 'student'])
+
 </body>
 </html>
